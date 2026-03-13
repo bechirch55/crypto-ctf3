@@ -1,0 +1,1 @@
+When two numbers are very close together, their difference and their product have a special relationship. Look into Fermat's factorization method
